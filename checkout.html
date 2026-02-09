@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="checkout.css">
+    <title>Finalizar Compra</title>
+</head>
+
+<body>
+
+    <div class="overlay">
+        <div class="form-container">
+            <h1>Finalizar Compra</h1>
+
+            <form id="formCompra">
+                <label>Nome Completo:</label>
+                <input type="text" required>
+
+                <label>Email:</label>
+                <input type="email" required>
+
+                <label>Telefone:</label>
+                <input type="tel" required>
+
+                <button type="submit">Confirmar Compra</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById("formCompra").addEventListener("submit", function (event) {
+            event.preventDefault();
+            window.location.href = "sucesso.html";
+        });
+    </script>
+
+</body>
+
+</html>

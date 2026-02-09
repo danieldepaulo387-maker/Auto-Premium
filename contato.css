@@ -1,0 +1,86 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #1c1c1c, #2e2e2e);
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Container centralizado */
+h1,
+p,
+ul,
+a {
+    max-width: 600px;
+    width: 100%;
+}
+
+/* Título */
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #f8c146;
+}
+
+/* Parágrafo */
+p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* Lista de contatos */
+ul {
+    list-style: none;
+    background-color: #ffffff;
+    color: #333333;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+ul li {
+    margin-bottom: 12px;
+    font-size: 1rem;
+}
+
+ul li strong {
+    color: #000000;
+}
+
+/* Botão */
+a {
+    text-align: center;
+}
+
+button {
+    background-color: #f8c146;
+    color: #000000;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #e0a800;
+    transform: scale(1.05);
+}
